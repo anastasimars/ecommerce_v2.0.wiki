@@ -1,0 +1,1 @@
+### **Nazewnictwo metod testowych:**
