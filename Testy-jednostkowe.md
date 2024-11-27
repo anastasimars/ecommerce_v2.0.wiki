@@ -35,7 +35,8 @@ logikę bez faktycznego wywoływania metod innych serwisów.
 **@InjectMocks** wstrzykuje mocki do testowanej klasy (CartServiceImpl), dzięki czemu nasz testowany obiekt
 będzie używał mockowanych serwisów zamiast prawdziwych.
 Przykład kodu:
-```@Mock 
+```
+@Mock 
 private DataCartService dataCartServiceMock; 
 @Mock 
 private DataProductService dataProductServiceMock; 
