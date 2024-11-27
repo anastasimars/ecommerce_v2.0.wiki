@@ -18,14 +18,14 @@ Sam test piszemy w formacie:
 Używamy też adnotacji `@DisplayName` dla lepszej czytelności, np.: `@DisplayName("should add a new cart
 product")` – opisuje, co test powinien osiągnąć.
 
-   ``` @Test 
+   ``` 
+    @Test 
     @DisplayName("should add a new cart product") 
     void addItemToCart_whenProductDoesNotExist_shouldAddNewProduct() { 
         //given 
         //when 
         //then 
-    } 
-``` 
+    } ``` 
 
 ## Jak mockować serwisy:
 Aby symulować zachowanie zależności w testach, używamy mocków. Dzięki nim możemy testować naszą
