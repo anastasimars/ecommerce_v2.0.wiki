@@ -25,7 +25,8 @@ product")` – opisuje, co test powinien osiągnąć.
         //given 
         //when 
         //then 
-    } ``` 
+    } 
+  ``` 
 
 ## Jak mockować serwisy:
 Aby symulować zachowanie zależności w testach, używamy mocków. Dzięki nim możemy testować naszą
