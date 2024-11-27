@@ -55,10 +55,11 @@ Stubowanie polega na ustawieniu sztucznych wyników dla metod, bez faktycznego w
 Przy pomocy mocków możemy definiować, jakie wartości (stubs) mają być zwracane przez określone metody
 w zależności od scenariusza. Używamy do tego **when(...).thenReturn(...)**.
 Przykład:
+
 `when(dataCartServiceMock.getCartByTechnicalId(PREPARED_CART_UUID)).thenReturn(givenCartEntity); `
  
-**when(...)** – wskazujemy metodę mockowanego serwisu, która powinna zwracać określony wynik.
-**.thenReturn(...)** – definiujemy, co metoda powinna zwrócić, gdy zostanie wywołana.
+> **when(...)** – wskazujemy metodę mockowanego serwisu, która powinna zwracać określony wynik.
+> **.thenReturn(...)** – definiujemy, co metoda powinna zwrócić, gdy zostanie wywołana.
 
 ## Metody @BeforeEach, @BeforeAll, @AfterAll:
 **@BeforeEach **– ta metoda jest uruchamiana przed każdym testem. Możemy w niej ustawić wspólne dane
