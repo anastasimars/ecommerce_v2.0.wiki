@@ -1,6 +1,7 @@
 # Testy jednostkowe
 ## Nazewnictwo metod testowych:
-_Dobra praktyka: Nazwa testu powinna jasno komunikować jego cel_
+_Dobra praktyka: Nazwa testu powinna jasno komunikować jego cel._
+
 W [ecommerce_v2.0](https://github.com/anastasimars/ecommerce_v2.0) nazwa metody będzie składała się z trzech części oddzielonych znakiem podkreślenia:
 1. Faktyczna nazwa metody z serwisu - np. addItemToCart
 2. Warunek początkowy - opisuje stan przed wykonaniem testu, np. whenProductDoesNotExist
