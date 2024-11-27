@@ -7,8 +7,8 @@ W [ecommerce_v2.0](https://github.com/anastasimars/ecommerce_v2.0) nazwa metody 
 3. Oczekiwany rezultat - np. shouldAddNewProduct
 
 Przykład pełnej nazwy metody testowej:
-``` @Test 
-void addItemToCart_whenProductDoesNotExist_shouldAddNewProduct()  ```
+` @Test 
+void addItemToCart_whenProductDoesNotExist_shouldAddNewProduct()  `
 
 ## Struktura testu:
 Sam test piszemy w formacie:
