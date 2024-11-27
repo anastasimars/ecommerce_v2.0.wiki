@@ -61,8 +61,8 @@ Przykład:
 
 `when(dataCartServiceMock.getCartByTechnicalId(PREPARED_CART_UUID)).thenReturn(givenCartEntity); `
  
-* *  **when(...)** – wskazujemy metodę mockowanego serwisu, która powinna zwracać określony wynik.
-* *  **.thenReturn(...)** – definiujemy, co metoda powinna zwrócić, gdy zostanie wywołana.
+*  **when(...)** – wskazujemy metodę mockowanego serwisu, która powinna zwracać określony wynik.
+*  **.thenReturn(...)** – definiujemy, co metoda powinna zwrócić, gdy zostanie wywołana.
 
 ## Metody @BeforeEach, @BeforeAll, @AfterAll:
 
