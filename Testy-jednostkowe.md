@@ -35,12 +35,11 @@ będzie używał mockowanych serwisów zamiast prawdziwych.
 Przykład kodu:
 ```@Mock 
 private DataCartService dataCartServiceMock; 
- 
 @Mock 
 private DataProductService dataProductServiceMock; 
- 
 @InjectMocks 
-private CartServiceImpl cartSuT;```  
+private CartServiceImpl cartSuT;
+```  
  
 Dodaj nad klasą `@ExtendWith(MockitoExtension.class)`, żeby automatycznie zainicjalizować mocki.
 ```@ExtendWith(MockitoExtension.class) 
