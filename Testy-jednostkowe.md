@@ -62,36 +62,47 @@ Przykład:
 > **.thenReturn(...)** – definiujemy, co metoda powinna zwrócić, gdy zostanie wywołana.
 
 ## Metody @BeforeEach, @BeforeAll, @AfterAll:
-**@BeforeEach **– ta metoda jest uruchamiana przed każdym testem. Możemy w niej ustawić wspólne dane
+**@BeforeEach ** – ta metoda jest uruchamiana przed każdym testem. Możemy w niej ustawić wspólne dane
 testowe lub inicjalizować obiekty potrzebne do każdego testu. Przed każdym uruchomieniem testu dane zostaną stworzone od nowa. Przykład:
-```  @BeforeEach 
+```  
+@BeforeEach 
     void setUp() { 
         // kod, który będzie uruchomiony przed każdym testem 
-    }  ```
+    }  
+```
 **@BeforeAll** – ta metoda jest uruchamiana raz, przed wszystkimi testami. Możemy ją wykorzystać do
 ustawienia zasobów globalnych, np. inicjalizacji statycznych zasobów, które będą używane we wszystkich
 testach. Musi być oznaczona jako static. Przykład:
-``` @BeforeAll 
+
+``` 
+@BeforeAll 
 static void initAll() { 
     // kod, który będzie uruchomiony raz, przed wszystkimi testami 
-} ```
+} 
+```
 **@AfterAll** – ta metoda jest uruchamiana raz, po wykonaniu wszystkich testów. Przydaje się do zwalniania
 zasobów lub porządkowania po zakończeniu testów. Przykład:
-``` @AfterAll 
+
+``` 
+@AfterAll 
 static void tearDownAll() { 
     // kod, który będzie uruchomiony raz, po wszystkich testach 
-} ```
+} 
+```
 ## Asercje:
 Asercje służą do sprawdzania, czy wynik testu jest zgodny z oczekiwaniami. Przykład:
-``` verify(dataCartServiceMock).saveCart(givenCartEntity); 
+``` 
+verify(dataCartServiceMock).saveCart(givenCartEntity); 
 CartProductEntity cartProduct = getCartProductEntity(givenCartEntity, 
 givenProductEntity).get(); 
 assertEquals(EXPECTED_QUANTITY_FOR_CART_PRODUCT_ENTITY, 
-cartProduct.getQuantity()); ```
+cartProduct.getQuantity()); 
+```
  
 **verify(...)** – sprawdza, czy dana metoda (saveCart) została wywołana z określonym argumentem
 **(givenCartEntity). assertEquals(...)** – sprawdza, czy oczekiwana wartość
 **(EXPECTED_QUANTITY_FOR_CART_PRODUCT_ENTITY)** jest równa faktycznej wartości (cartProduct.getQuantity()).
+
 ## Parametryzowane testy:
 Parametryzowane testy umożliwiają przetestowanie tej samej logiki z różnymi zestawami danych wejściowych.
 Do parametryzowania testów w JUnit 5 używamy adnotacji `@ParameterizedTest` wraz z `@MethodSource`.
