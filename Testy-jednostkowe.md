@@ -17,6 +17,7 @@ Sam test piszemy w formacie:
 * // then – piszemy asercje, aby sprawdzić, czy wynik spełnia nasze oczekiwania.
 Używamy też adnotacji `@DisplayName` dla lepszej czytelności, np.: `@DisplayName("should add a new cart
 product")` – opisuje, co test powinien osiągnąć.
+
    ``` @Test 
     @DisplayName("should add a new cart product") 
     void addItemToCart_whenProductDoesNotExist_shouldAddNewProduct() { 
