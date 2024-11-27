@@ -45,16 +45,17 @@ private CartServiceImpl cartSuT;
 ```  
  
 Dodaj nad klasą `@ExtendWith(MockitoExtension.class)`, żeby automatycznie zainicjalizować mocki.
-```@ExtendWith(MockitoExtension.class) 
-class CartServiceImplTest {} ```
+```
+@ExtendWith(MockitoExtension.class) 
+class CartServiceImplTest {} 
+```
 
 ## Stubs:
 Stubowanie polega na ustawieniu sztucznych wyników dla metod, bez faktycznego wywoływania ich logiki.
 Przy pomocy mocków możemy definiować, jakie wartości (stubs) mają być zwracane przez określone metody
 w zależności od scenariusza. Używamy do tego **when(...).thenReturn(...)**.
 Przykład:
-``` when(dataCartServiceMock.getCartByTechnicalId(PREPARED_CART_UUID)) 
-    .thenReturn(givenCartEntity); ```
+`when(dataCartServiceMock.getCartByTechnicalId(PREPARED_CART_UUID)).thenReturn(givenCartEntity); `
  
 **when(...)** – wskazujemy metodę mockowanego serwisu, która powinna zwracać określony wynik.
 **.thenReturn(...)** – definiujemy, co metoda powinna zwrócić, gdy zostanie wywołana.
