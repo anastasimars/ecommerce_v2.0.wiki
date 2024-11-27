@@ -59,10 +59,11 @@ Przykład:
 
 `when(dataCartServiceMock.getCartByTechnicalId(PREPARED_CART_UUID)).thenReturn(givenCartEntity); `
  
-> **when(...)** – wskazujemy metodę mockowanego serwisu, która powinna zwracać określony wynik.
-> **.thenReturn(...)** – definiujemy, co metoda powinna zwrócić, gdy zostanie wywołana.
+* *  **when(...)** – wskazujemy metodę mockowanego serwisu, która powinna zwracać określony wynik.
+* *  **.thenReturn(...)** – definiujemy, co metoda powinna zwrócić, gdy zostanie wywołana.
 
 ## Metody @BeforeEach, @BeforeAll, @AfterAll:
+
 **@BeforeEach ** – ta metoda jest uruchamiana przed każdym testem. Możemy w niej ustawić wspólne dane
 testowe lub inicjalizować obiekty potrzebne do każdego testu. Przed każdym uruchomieniem testu dane zostaną stworzone od nowa. Przykład:
 ```  
@@ -113,7 +114,8 @@ Do parametryzowania testów w JUnit 5 używamy adnotacji `@ParameterizedTest` wr
 provideDataForAddItemToCart.
 3. Każdy `Arguments.of(...)` reprezentuje inny zestaw danych testowych
 Przykład:
-``` @ParameterizedTest 
+``` 
+@ParameterizedTest 
 @MethodSource("dataForAddItemToCart") 
 void addItemToCart_shouldHandleDifferentScenarios(String givenCartId, String 
 givenProductId){ 
